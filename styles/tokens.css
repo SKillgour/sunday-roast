@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #1e2d1a;
+  --color-accent: #c4933f;
+  --color-accent-hover: #a87832;
+  --color-bg: #faf7f0;
+  --color-surface: #f0e8d5;
+  --color-dark-surface: #1e2d1a;
+  --color-text: #1e2d1a;
+  --color-text-muted: #7a6b50;
+  --color-text-on-dark: #f5efdf;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+  --radius: 3px;
+  --radius-lg: 6px;
+  --transition: 0.25s ease;
+  --container: 1200px;
+}
