@@ -92,7 +92,7 @@ export default function SundayHero() {
   return (
     <section className="sr-hero" aria-label="Hero">
       <Image
-        src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1800&auto=format&fit=crop&q=80"
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&auto=format&fit=crop&q=80"
         alt="A beautifully presented Sunday roast dinner with all the trimmings"
         fill
         priority
